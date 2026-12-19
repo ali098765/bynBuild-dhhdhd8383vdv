@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">fayrooz</string>
+    <string name="app_name_full">fayrooz</string>
+    <string name="system_status">حالة النظام</string>
+    <string name="status_connected">الترجمة المباشرة تعمل</string>
+    <string name="status_disconnected">جاهز / غير متصل</string>
+    <string name="target_dubbing_language">لغة الترجمة المطلوبة</string>
+    <string name="select_language">اختر اللغة</string>
+    <string name="no_results_found">لا توجد نتائج</string>
+    <string name="floating_widget">النافذة العائمة</string>
+    <string name="enable_overlay">فعّل الظهور فوق التطبيقات للتحكم من الخارج</string>
+    <string name="grant_permission_widget">امنح إذن النافذة العائمة</string>
+    <string name="btn_stop">إيقاف الترجمة</string>
+    <string name="btn_start">بدء الترجمة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="gemini_api_key">مفتاح Gemini API</string>
+    <string name="dubbing_volume">مستوى صوت الدبلجة: %1$d%%</string>
+    <string name="original_volume">مستوى صوت الفيديو الأصلي: %1$d%%</string>
+    <string name="volume_description">تحكم بمستوى صوت الدبلجة والصوت الأصلي بشكل مستقل.</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="settings_saved">تم حفظ الإعدادات</string>
+    <string name="hide">إخفاء</string>
+    <string name="show">إظهار</string>
+    <string name="get_api_key">الحصول على مفتاح Gemini</string>
+    <string name="api_key_guide">لاستخدام الترجمة المباشرة، أدخل مفتاح Gemini API من Google AI Studio.</string>
+    <string name="help_title">طريقة استخدام fayrooz</string>
+    <string name="help_content">1. افتح الإعدادات وأدخل مفتاح Gemini API.
+2. اختر لغة الترجمة واللهجة المطلوبة.
+3. اضبط مستوى صوت الدبلجة والصوت الأصلي.
+4. اضغط بدء الترجمة ووافق على التقاط صوت النظام.
+5. يعتمد التقاط الصوت على دعم التطبيق المصدر لميزة Audio Playback Capture.</string>
+    <string name="close">إغلاق</string>
+    <string name="voice_persona">صوت الدبلجة</string>
+    <string name="voice_persona_desc">اختر صوتاً نسائياً للدبلجة المباشرة</string>
+    <string name="voice_puck">Puck</string>
+    <string name="voice_charon">Charon</string>
+    <string name="voice_aoede">Aoede (نسائي)</string>
+    <string name="voice_fenrir">Fenrir</string>
+    <string name="voice_kore">Kore (نسائي)</string>
+    <string name="dubbing_mode">وضع الترجمة</string>
+    <string name="mode_hybrid">صوت وترجمة نصية</string>
+    <string name="mode_audio_only">صوت فقط</string>
+    <string name="mode_subtitle_only">ترجمة نصية فقط</string>
+    <string name="live_subtitles">الترجمة المباشرة</string>
+    <string name="subtitles_preview">النص المترجم مباشرة</string>
+    <string name="subtitles_waiting">بانتظار الكلام...</string>
+    <string name="audio_mixer">متحكم الصوت</string>
+    <string name="dubbed_voice_volume">صوت الدبلجة</string>
+    <string name="original_media_volume">صوت الفيديو الأصلي</string>
+    <string name="target_dialect">اللهجة</string>
+    <string name="select_dialect">اختر اللهجة</string>
+    <string name="standard_dialect">الفصحى / الافتراضي</string>
+    <string name="dual_subtitles">عرض النص الأصلي والمترجم</string>
+    <string name="dual_subtitles_desc">إظهار الكلام الأصلي فوق الترجمة</string>
+    <string name="mute_dubbing">كتم صوت الدبلجة</string>
+    <string name="mute_original">كتم صوت الفيديو الأصلي</string>
+</resources>
